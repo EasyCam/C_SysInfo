@@ -1,3 +1,7 @@
+// C_SysInfo：一款使用C语言编写的跨平台系统信息迅速获取的工具软件
+
+// 版本号：1.0
+
 // C_SysInfo - A simple system information tool written in C
 #include <stdio.h>
 #include <stdlib.h>
